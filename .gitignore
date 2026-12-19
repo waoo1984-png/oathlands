@@ -1,0 +1,11 @@
+# 美术源图 / 历史打包 / 历史快照（体积过大，不上传）
+art/
+dist/
+backup/
+# web 发布目录是 web/index.html + assets 的副本，源文件已在根目录
+web/
+# 临时 / 缓存
+.work/
+*.log
+.tmp_*
+__pycache__/
