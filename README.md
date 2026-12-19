@@ -1,6 +1,6 @@
 # 铁誓 · 挂机编年史（v2.7）
 
-近未来科幻机甲题材的单机放置 RPG，可玩原型。**双击 `oathlands.html` 即玩**（必须与 `assets/` 目录放在一起）。
+近未来科幻机甲题材的单机放置 RPG，可玩原型。**在线直接玩（国内可直连）→ <https://waoo1984-png.github.io/oathlands/>**；也可**双击 `oathlands.html` 即玩**（必须与 `assets/` 目录放在一起）。
 由 Hermes 完成 v0.1–v0.2 原型，v0.3 起由 WorkBuddy 接手维护——接手审计、缺陷修复与路线图见 **[HANDOVER.md](HANDOVER.md)**。
 
 ## 怎么玩
@@ -47,6 +47,8 @@ oathlands/
 ├── oathlands.html        ← 构建产物（约 360KB；需与 assets/ 同目录）
 ├── build.py              ← 把 src/ 四个文件 + assets/index.json 拼成单文件 HTML
 ├── package.py            ← 打包 dist/oathlands-v2.7.zip（HTML + assets + 文档）
+├── deploy_gh_pages.py    ← 把 web/ 推到 gh-pages 分支并等 Pages 重建完（线上版发布）
+├── web/                  ← 线上发布源（index.html + 压缩过的 assets，约 13.5MB；不入库）
 ├── STEAM.md              ← Steam 上架可行性、定价建议与改造清单（v2.3 商业评估）
 ├── HANDOVER.md           ← 接手文档：架构、本轮修复、风险与路线图
 ├── src/
@@ -93,6 +95,8 @@ python build.py              # 重新生成 oathlands.html
 node test/run_all.js         # 全部回归（核心 + 迁移 + 美术 + 无头浏览器冒烟，约 15 秒）
 node test/sim.js all 1.5     # 三个职业各自动玩 1.5 小时，看曲线
 python package.py            # 打包 dist/oathlands-v2.7.zip
+# 更新了 web/（index.html + 压缩素材）之后，发布到 GitHub Pages：
+python deploy_gh_pages.py    # 推 gh-pages 分支 → https://waoo1984-png.github.io/oathlands/
 ```
 
 > `test/smoke.js` 不依赖 npm 包：自动查找本机 `chrome-headless-shell` / Chrome / Edge，也可用环境变量 `CHROME_BIN` 指定；加 `--shots <目录>` 可输出各页签截图。
@@ -375,7 +379,7 @@ python package.py            # 打包 dist/oathlands-v2.7.zip
 
 欢迎试玩并提意见！本作是浏览器单机放置 RPG，无需安装、无需联网账号。
 
-- **在线试玩**：打开本仓库的 GitHub Pages（`https://waoo1984-png.github.io/oathlands/`），或直接使用朋友间分享的国内访问链接。
+- **在线试玩**：<https://waoo1984-png.github.io/oathlands/>（GitHub Pages，国内可直接打开，打开即游戏；`gh-pages` 分支由 `deploy_gh_pages.py` 发布）。
 - **本地运行**：下载本仓库 ZIP，双击 `oathlands.html` 即可离线玩（素材在 `assets/` 目录，需与 HTML 同级）。
 - **提意见 / 报 Bug**：点本仓库顶部 **Issues** → **New issue**，建议按下面模板填写，方便定位问题：
 
