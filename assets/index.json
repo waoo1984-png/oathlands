@@ -1,0 +1,2256 @@
+{
+ "char_warrior_battle": {
+  "path": "assets/characters/char_warrior_battle.png",
+  "w": 384,
+  "h": 384,
+  "kind": "character",
+  "name": "铁卫 · 战斗"
+ },
+ "fx_shield_bash": {
+  "path": "assets/fx/fx_shield_bash.png",
+  "w": 1024,
+  "h": 256,
+  "frames": 4,
+  "kind": "fx",
+  "name": "shield_bash",
+  "gif": "assets/fx/fx_shield_bash.gif"
+ },
+ "atk_warrior": {
+  "path": "assets/fx/atk_warrior.png",
+  "w": 1024,
+  "h": 256,
+  "frames": 4,
+  "kind": "fx",
+  "name": "普攻·铁卫",
+  "gif": "assets/fx/atk_warrior.gif"
+ },
+ "mon_z1_1": {
+  "path": "assets/monsters/mon_z1_1.png",
+  "w": 320,
+  "h": 320,
+  "kind": "monster",
+  "name": "异星猎狼"
+ },
+ "boss_z1": {
+  "path": "assets/bosses/boss_z1.png",
+  "w": 448,
+  "h": 448,
+  "kind": "boss",
+  "name": "狼王 · 芬里尔机甲兽"
+ },
+ "mon_z3_1": {
+  "path": "assets/monsters/mon_z3_1.png",
+  "w": 320,
+  "h": 320,
+  "kind": "monster",
+  "name": "沼泽生化术士"
+ },
+ "eq_weapon_1_r0": {
+  "path": "assets/equipment/eq_weapon_1_r0.png",
+  "w": 128,
+  "h": 128,
+  "kind": "equipment",
+  "name": "等离子剑（普通）"
+ },
+ "eq_weapon_1_r3": {
+  "path": "assets/equipment/eq_weapon_1_r3.png",
+  "w": 128,
+  "h": 128,
+  "kind": "equipment",
+  "name": "星骸等离子剑（史诗）"
+ },
+ "mon_z1_2": {
+  "path": "assets/monsters/mon_z1_2.png",
+  "w": 320,
+  "h": 320,
+  "kind": "monster",
+  "name": "废土掠夺者"
+ },
+ "mon_z1_3": {
+  "path": "assets/monsters/mon_z1_3.png",
+  "w": 320,
+  "h": 320,
+  "kind": "monster",
+  "name": "装甲野猪"
+ },
+ "mon_z1_4": {
+  "path": "assets/monsters/mon_z1_4.png",
+  "w": 320,
+  "h": 320,
+  "kind": "monster",
+  "name": "孢子菌怪"
+ },
+ "mon_z2_1": {
+  "path": "assets/monsters/mon_z2_1.png",
+  "w": 320,
+  "h": 320,
+  "kind": "monster",
+  "name": "矿洞翼蝠"
+ },
+ "mon_z2_2": {
+  "path": "assets/monsters/mon_z2_2.png",
+  "w": 320,
+  "h": 320,
+  "kind": "monster",
+  "name": "矿难改造尸兵"
+ },
+ "mon_z2_3": {
+  "path": "assets/monsters/mon_z2_3.png",
+  "w": 320,
+  "h": 320,
+  "kind": "monster",
+  "name": "岩石拳采矿机甲"
+ },
+ "mon_z2_4": {
+  "path": "assets/monsters/mon_z2_4.png",
+  "w": 320,
+  "h": 320,
+  "kind": "monster",
+  "name": "塌方碎石傀儡"
+ },
+ "boss_z2": {
+  "path": "assets/bosses/boss_z2.png",
+  "w": 448,
+  "h": 448,
+  "kind": "boss",
+  "name": "矿坑之主 · 格罗姆机甲"
+ },
+ "mon_z3_2": {
+  "path": "assets/monsters/mon_z3_2.png",
+  "w": 320,
+  "h": 320,
+  "kind": "monster",
+  "name": "腐烂感染体"
+ },
+ "mon_z3_3": {
+  "path": "assets/monsters/mon_z3_3.png",
+  "w": 320,
+  "h": 320,
+  "kind": "monster",
+  "name": "毒沼装甲鳄"
+ },
+ "mon_z3_4": {
+  "path": "assets/monsters/mon_z3_4.png",
+  "w": 320,
+  "h": 320,
+  "kind": "monster",
+  "name": "毒雾幽影"
+ },
+ "boss_z3": {
+  "path": "assets/bosses/boss_z3.png",
+  "w": 448,
+  "h": 448,
+  "kind": "boss",
+  "name": "沼泽母巢 · 乌鲁"
+ },
+ "mon_z4_1": {
+  "path": "assets/monsters/mon_z4_1.png",
+  "w": 320,
+  "h": 320,
+  "kind": "monster",
+  "name": "叛军电磁弩手"
+ },
+ "mon_z4_2": {
+  "path": "assets/monsters/mon_z4_2.png",
+  "w": 320,
+  "h": 320,
+  "kind": "monster",
+  "name": "黑曜重装卫兵"
+ },
+ "mon_z4_3": {
+  "path": "assets/monsters/mon_z4_3.png",
+  "w": 320,
+  "h": 320,
+  "kind": "monster",
+  "name": "哨塔全息塔灵"
+ },
+ "mon_z4_4": {
+  "path": "assets/monsters/mon_z4_4.png",
+  "w": 320,
+  "h": 320,
+  "kind": "monster",
+  "name": "石像鬼机械兽"
+ },
+ "boss_z4": {
+  "path": "assets/bosses/boss_z4.png",
+  "w": 448,
+  "h": 448,
+  "kind": "boss",
+  "name": "哨塔统领 · 瓦伦机甲"
+ },
+ "mon_z5_1": {
+  "path": "assets/monsters/mon_z5_1.png",
+  "w": 320,
+  "h": 320,
+  "kind": "monster",
+  "name": "霜魂改造修士"
+ },
+ "mon_z5_2": {
+  "path": "assets/monsters/mon_z5_2.png",
+  "w": 320,
+  "h": 320,
+  "kind": "monster",
+  "name": "寒冰能量元素"
+ },
+ "mon_z5_3": {
+  "path": "assets/monsters/mon_z5_3.png",
+  "w": 320,
+  "h": 320,
+  "kind": "monster",
+  "name": "骸骨机械骑士"
+ },
+ "mon_z5_4": {
+  "path": "assets/monsters/mon_z5_4.png",
+  "w": 320,
+  "h": 320,
+  "kind": "monster",
+  "name": "冰棘异星兽"
+ },
+ "boss_z5": {
+  "path": "assets/bosses/boss_z5.png",
+  "w": 448,
+  "h": 448,
+  "kind": "boss",
+  "name": "院长 · 伊索尔德"
+ },
+ "mon_z6_1": {
+  "path": "assets/monsters/mon_z6_1.png",
+  "w": 320,
+  "h": 320,
+  "kind": "monster",
+  "name": "沙地装甲鳄"
+ },
+ "mon_z6_2": {
+  "path": "assets/monsters/mon_z6_2.png",
+  "w": 320,
+  "h": 320,
+  "kind": "monster",
+  "name": "骸骨拾荒改造人"
+ },
+ "mon_z6_3": {
+  "path": "assets/monsters/mon_z6_3.png",
+  "w": 320,
+  "h": 320,
+  "kind": "monster",
+  "name": "幼年异星飞龙"
+ },
+ "mon_z6_4": {
+  "path": "assets/monsters/mon_z6_4.png",
+  "w": 320,
+  "h": 320,
+  "kind": "monster",
+  "name": "荒原机械巨蝎"
+ },
+ "boss_z6": {
+  "path": "assets/bosses/boss_z6.png",
+  "w": 448,
+  "h": 448,
+  "kind": "boss",
+  "name": "骸骨古龙 · 卡拉赫"
+ },
+ "char_warrior_portrait": {
+  "path": "assets/characters/char_warrior_portrait.png",
+  "w": 384,
+  "h": 384,
+  "kind": "character",
+  "name": "铁卫 · 立绘"
+ },
+ "char_mage_portrait": {
+  "path": "assets/characters/char_mage_portrait.png",
+  "w": 384,
+  "h": 384,
+  "kind": "character",
+  "name": "等离子术士 · 立绘"
+ },
+ "char_mage_battle": {
+  "path": "assets/characters/char_mage_battle.png",
+  "w": 384,
+  "h": 384,
+  "kind": "character",
+  "name": "等离子术士 · 战斗"
+ },
+ "char_ranger_portrait": {
+  "path": "assets/characters/char_ranger_portrait.png",
+  "w": 384,
+  "h": 384,
+  "kind": "character",
+  "name": "轨道游骑 · 立绘"
+ },
+ "char_ranger_battle": {
+  "path": "assets/characters/char_ranger_battle.png",
+  "w": 384,
+  "h": 384,
+  "kind": "character",
+  "name": "轨道游骑 · 战斗"
+ },
+ "eq_weapon_1_r1": {
+  "path": "assets/equipment/eq_weapon_1_r1.png",
+  "w": 128,
+  "h": 128,
+  "kind": "equipment",
+  "name": "精铸等离子剑（精良）"
+ },
+ "eq_weapon_1_r2": {
+  "path": "assets/equipment/eq_weapon_1_r2.png",
+  "w": 128,
+  "h": 128,
+  "kind": "equipment",
+  "name": "符文等离子剑（稀有）"
+ },
+ "eq_weapon_1_r4": {
+  "path": "assets/equipment/eq_weapon_1_r4.png",
+  "w": 128,
+  "h": 128,
+  "kind": "equipment",
+  "name": "不朽等离子剑（传说）"
+ },
+ "eq_weapon_2_r0": {
+  "path": "assets/equipment/eq_weapon_2_r0.png",
+  "w": 128,
+  "h": 128,
+  "kind": "equipment",
+  "name": "能量战斧（普通）"
+ },
+ "eq_weapon_2_r1": {
+  "path": "assets/equipment/eq_weapon_2_r1.png",
+  "w": 128,
+  "h": 128,
+  "kind": "equipment",
+  "name": "精铸能量战斧（精良）"
+ },
+ "eq_weapon_2_r2": {
+  "path": "assets/equipment/eq_weapon_2_r2.png",
+  "w": 128,
+  "h": 128,
+  "kind": "equipment",
+  "name": "符文能量战斧（稀有）"
+ },
+ "eq_weapon_2_r3": {
+  "path": "assets/equipment/eq_weapon_2_r3.png",
+  "w": 128,
+  "h": 128,
+  "kind": "equipment",
+  "name": "星骸能量战斧（史诗）"
+ },
+ "eq_weapon_2_r4": {
+  "path": "assets/equipment/eq_weapon_2_r4.png",
+  "w": 128,
+  "h": 128,
+  "kind": "equipment",
+  "name": "不朽能量战斧（传说）"
+ },
+ "eq_weapon_3_r0": {
+  "path": "assets/equipment/eq_weapon_3_r0.png",
+  "w": 128,
+  "h": 128,
+  "kind": "equipment",
+  "name": "电磁重锤（普通）"
+ },
+ "eq_weapon_3_r1": {
+  "path": "assets/equipment/eq_weapon_3_r1.png",
+  "w": 128,
+  "h": 128,
+  "kind": "equipment",
+  "name": "精铸电磁重锤（精良）"
+ },
+ "eq_weapon_3_r2": {
+  "path": "assets/equipment/eq_weapon_3_r2.png",
+  "w": 128,
+  "h": 128,
+  "kind": "equipment",
+  "name": "符文电磁重锤（稀有）"
+ },
+ "eq_weapon_3_r3": {
+  "path": "assets/equipment/eq_weapon_3_r3.png",
+  "w": 128,
+  "h": 128,
+  "kind": "equipment",
+  "name": "星骸电磁重锤（史诗）"
+ },
+ "eq_weapon_3_r4": {
+  "path": "assets/equipment/eq_weapon_3_r4.png",
+  "w": 128,
+  "h": 128,
+  "kind": "equipment",
+  "name": "不朽电磁重锤（传说）"
+ },
+ "eq_weapon_4_r0": {
+  "path": "assets/equipment/eq_weapon_4_r0.png",
+  "w": 128,
+  "h": 128,
+  "kind": "equipment",
+  "name": "光束弯刀（普通）"
+ },
+ "eq_weapon_4_r1": {
+  "path": "assets/equipment/eq_weapon_4_r1.png",
+  "w": 128,
+  "h": 128,
+  "kind": "equipment",
+  "name": "精铸光束弯刀（精良）"
+ },
+ "eq_weapon_4_r2": {
+  "path": "assets/equipment/eq_weapon_4_r2.png",
+  "w": 128,
+  "h": 128,
+  "kind": "equipment",
+  "name": "符文光束弯刀（稀有）"
+ },
+ "eq_weapon_4_r3": {
+  "path": "assets/equipment/eq_weapon_4_r3.png",
+  "w": 128,
+  "h": 128,
+  "kind": "equipment",
+  "name": "星骸光束弯刀（史诗）"
+ },
+ "eq_weapon_4_r4": {
+  "path": "assets/equipment/eq_weapon_4_r4.png",
+  "w": 128,
+  "h": 128,
+  "kind": "equipment",
+  "name": "不朽光束弯刀（传说）"
+ },
+ "eq_weapon_5_r0": {
+  "path": "assets/equipment/eq_weapon_5_r0.png",
+  "w": 128,
+  "h": 128,
+  "kind": "equipment",
+  "name": "轨道长枪（普通）"
+ },
+ "eq_weapon_5_r1": {
+  "path": "assets/equipment/eq_weapon_5_r1.png",
+  "w": 128,
+  "h": 128,
+  "kind": "equipment",
+  "name": "精铸轨道长枪（精良）"
+ },
+ "eq_weapon_5_r2": {
+  "path": "assets/equipment/eq_weapon_5_r2.png",
+  "w": 128,
+  "h": 128,
+  "kind": "equipment",
+  "name": "符文轨道长枪（稀有）"
+ },
+ "eq_weapon_5_r3": {
+  "path": "assets/equipment/eq_weapon_5_r3.png",
+  "w": 128,
+  "h": 128,
+  "kind": "equipment",
+  "name": "星骸轨道长枪（史诗）"
+ },
+ "eq_weapon_5_r4": {
+  "path": "assets/equipment/eq_weapon_5_r4.png",
+  "w": 128,
+  "h": 128,
+  "kind": "equipment",
+  "name": "不朽轨道长枪（传说）"
+ },
+ "eq_armor_1_r0": {
+  "path": "assets/equipment/eq_armor_1_r0.png",
+  "w": 128,
+  "h": 128,
+  "kind": "equipment",
+  "name": "纳米纤维甲（普通）"
+ },
+ "eq_armor_1_r1": {
+  "path": "assets/equipment/eq_armor_1_r1.png",
+  "w": 128,
+  "h": 128,
+  "kind": "equipment",
+  "name": "精铸纳米纤维甲（精良）"
+ },
+ "eq_armor_1_r2": {
+  "path": "assets/equipment/eq_armor_1_r2.png",
+  "w": 128,
+  "h": 128,
+  "kind": "equipment",
+  "name": "符文纳米纤维甲（稀有）"
+ },
+ "eq_armor_1_r3": {
+  "path": "assets/equipment/eq_armor_1_r3.png",
+  "w": 128,
+  "h": 128,
+  "kind": "equipment",
+  "name": "星骸纳米纤维甲（史诗）"
+ },
+ "eq_armor_1_r4": {
+  "path": "assets/equipment/eq_armor_1_r4.png",
+  "w": 128,
+  "h": 128,
+  "kind": "equipment",
+  "name": "不朽纳米纤维甲（传说）"
+ },
+ "eq_armor_2_r0": {
+  "path": "assets/equipment/eq_armor_2_r0.png",
+  "w": 128,
+  "h": 128,
+  "kind": "equipment",
+  "name": "复合装甲（普通）"
+ },
+ "eq_armor_2_r1": {
+  "path": "assets/equipment/eq_armor_2_r1.png",
+  "w": 128,
+  "h": 128,
+  "kind": "equipment",
+  "name": "精铸复合装甲（精良）"
+ },
+ "eq_armor_2_r2": {
+  "path": "assets/equipment/eq_armor_2_r2.png",
+  "w": 128,
+  "h": 128,
+  "kind": "equipment",
+  "name": "符文复合装甲（稀有）"
+ },
+ "eq_armor_2_r3": {
+  "path": "assets/equipment/eq_armor_2_r3.png",
+  "w": 128,
+  "h": 128,
+  "kind": "equipment",
+  "name": "星骸复合装甲（史诗）"
+ },
+ "eq_armor_2_r4": {
+  "path": "assets/equipment/eq_armor_2_r4.png",
+  "w": 128,
+  "h": 128,
+  "kind": "equipment",
+  "name": "不朽复合装甲（传说）"
+ },
+ "eq_armor_3_r0": {
+  "path": "assets/equipment/eq_armor_3_r0.png",
+  "w": 128,
+  "h": 128,
+  "kind": "equipment",
+  "name": "轻型外骨骼（普通）"
+ },
+ "eq_armor_3_r1": {
+  "path": "assets/equipment/eq_armor_3_r1.png",
+  "w": 128,
+  "h": 128,
+  "kind": "equipment",
+  "name": "精铸轻型外骨骼（精良）"
+ },
+ "eq_armor_3_r2": {
+  "path": "assets/equipment/eq_armor_3_r2.png",
+  "w": 128,
+  "h": 128,
+  "kind": "equipment",
+  "name": "符文轻型外骨骼（稀有）"
+ },
+ "eq_armor_3_r3": {
+  "path": "assets/equipment/eq_armor_3_r3.png",
+  "w": 128,
+  "h": 128,
+  "kind": "equipment",
+  "name": "星骸轻型外骨骼（史诗）"
+ },
+ "eq_armor_3_r4": {
+  "path": "assets/equipment/eq_armor_3_r4.png",
+  "w": 128,
+  "h": 128,
+  "kind": "equipment",
+  "name": "不朽轻型外骨骼（传说）"
+ },
+ "eq_armor_4_r0": {
+  "path": "assets/equipment/eq_armor_4_r0.png",
+  "w": 128,
+  "h": 128,
+  "kind": "equipment",
+  "name": "动力战袍（普通）"
+ },
+ "eq_armor_4_r1": {
+  "path": "assets/equipment/eq_armor_4_r1.png",
+  "w": 128,
+  "h": 128,
+  "kind": "equipment",
+  "name": "精铸动力战袍（精良）"
+ },
+ "eq_armor_4_r2": {
+  "path": "assets/equipment/eq_armor_4_r2.png",
+  "w": 128,
+  "h": 128,
+  "kind": "equipment",
+  "name": "符文动力战袍（稀有）"
+ },
+ "eq_armor_4_r3": {
+  "path": "assets/equipment/eq_armor_4_r3.png",
+  "w": 128,
+  "h": 128,
+  "kind": "equipment",
+  "name": "星骸动力战袍（史诗）"
+ },
+ "eq_armor_4_r4": {
+  "path": "assets/equipment/eq_armor_4_r4.png",
+  "w": 128,
+  "h": 128,
+  "kind": "equipment",
+  "name": "不朽动力战袍（传说）"
+ },
+ "eq_trinket_1_r0": {
+  "path": "assets/equipment/eq_trinket_1_r0.png",
+  "w": 128,
+  "h": 128,
+  "kind": "equipment",
+  "name": "狼牙能量护符（普通）"
+ },
+ "eq_trinket_1_r1": {
+  "path": "assets/equipment/eq_trinket_1_r1.png",
+  "w": 128,
+  "h": 128,
+  "kind": "equipment",
+  "name": "精铸狼牙能量护符（精良）"
+ },
+ "eq_trinket_1_r2": {
+  "path": "assets/equipment/eq_trinket_1_r2.png",
+  "w": 128,
+  "h": 128,
+  "kind": "equipment",
+  "name": "符文狼牙能量护符（稀有）"
+ },
+ "eq_trinket_1_r3": {
+  "path": "assets/equipment/eq_trinket_1_r3.png",
+  "w": 128,
+  "h": 128,
+  "kind": "equipment",
+  "name": "星骸狼牙能量护符（史诗）"
+ },
+ "eq_trinket_1_r4": {
+  "path": "assets/equipment/eq_trinket_1_r4.png",
+  "w": 128,
+  "h": 128,
+  "kind": "equipment",
+  "name": "不朽狼牙能量护符（传说）"
+ },
+ "eq_trinket_2_r0": {
+  "path": "assets/equipment/eq_trinket_2_r0.png",
+  "w": 128,
+  "h": 128,
+  "kind": "equipment",
+  "name": "数据指环（普通）"
+ },
+ "eq_trinket_2_r1": {
+  "path": "assets/equipment/eq_trinket_2_r1.png",
+  "w": 128,
+  "h": 128,
+  "kind": "equipment",
+  "name": "精铸数据指环（精良）"
+ },
+ "eq_trinket_2_r2": {
+  "path": "assets/equipment/eq_trinket_2_r2.png",
+  "w": 128,
+  "h": 128,
+  "kind": "equipment",
+  "name": "符文数据指环（稀有）"
+ },
+ "eq_trinket_2_r3": {
+  "path": "assets/equipment/eq_trinket_2_r3.png",
+  "w": 128,
+  "h": 128,
+  "kind": "equipment",
+  "name": "星骸数据指环（史诗）"
+ },
+ "eq_trinket_2_r4": {
+  "path": "assets/equipment/eq_trinket_2_r4.png",
+  "w": 128,
+  "h": 128,
+  "kind": "equipment",
+  "name": "不朽数据指环（传说）"
+ },
+ "eq_trinket_3_r0": {
+  "path": "assets/equipment/eq_trinket_3_r0.png",
+  "w": 128,
+  "h": 128,
+  "kind": "equipment",
+  "name": "铁誓核心吊坠（普通）"
+ },
+ "eq_trinket_3_r1": {
+  "path": "assets/equipment/eq_trinket_3_r1.png",
+  "w": 128,
+  "h": 128,
+  "kind": "equipment",
+  "name": "精铸铁誓核心吊坠（精良）"
+ },
+ "eq_trinket_3_r2": {
+  "path": "assets/equipment/eq_trinket_3_r2.png",
+  "w": 128,
+  "h": 128,
+  "kind": "equipment",
+  "name": "符文铁誓核心吊坠（稀有）"
+ },
+ "eq_trinket_3_r3": {
+  "path": "assets/equipment/eq_trinket_3_r3.png",
+  "w": 128,
+  "h": 128,
+  "kind": "equipment",
+  "name": "星骸铁誓核心吊坠（史诗）"
+ },
+ "eq_trinket_3_r4": {
+  "path": "assets/equipment/eq_trinket_3_r4.png",
+  "w": 128,
+  "h": 128,
+  "kind": "equipment",
+  "name": "不朽铁誓核心吊坠（传说）"
+ },
+ "eq_trinket_4_r0": {
+  "path": "assets/equipment/eq_trinket_4_r0.png",
+  "w": 128,
+  "h": 128,
+  "kind": "equipment",
+  "name": "猎手徽章（普通）"
+ },
+ "eq_trinket_4_r1": {
+  "path": "assets/equipment/eq_trinket_4_r1.png",
+  "w": 128,
+  "h": 128,
+  "kind": "equipment",
+  "name": "精铸猎手徽章（精良）"
+ },
+ "eq_trinket_4_r2": {
+  "path": "assets/equipment/eq_trinket_4_r2.png",
+  "w": 128,
+  "h": 128,
+  "kind": "equipment",
+  "name": "符文猎手徽章（稀有）"
+ },
+ "eq_trinket_4_r3": {
+  "path": "assets/equipment/eq_trinket_4_r3.png",
+  "w": 128,
+  "h": 128,
+  "kind": "equipment",
+  "name": "星骸猎手徽章（史诗）"
+ },
+ "eq_trinket_4_r4": {
+  "path": "assets/equipment/eq_trinket_4_r4.png",
+  "w": 128,
+  "h": 128,
+  "kind": "equipment",
+  "name": "不朽猎手徽章（传说）"
+ },
+ "item_wood": {
+  "path": "assets/items/item_wood.png",
+  "w": 128,
+  "h": 128,
+  "kind": "item",
+  "name": "纤维木"
+ },
+ "item_ore": {
+  "path": "assets/items/item_ore.png",
+  "w": 128,
+  "h": 128,
+  "kind": "item",
+  "name": "合金矿"
+ },
+ "item_herb": {
+  "path": "assets/items/item_herb.png",
+  "w": 128,
+  "h": 128,
+  "kind": "item",
+  "name": "星草"
+ },
+ "item_potion": {
+  "path": "assets/items/item_potion.png",
+  "w": 128,
+  "h": 128,
+  "kind": "item",
+  "name": "修复液"
+ },
+ "item_chest": {
+  "path": "assets/items/item_chest.png",
+  "w": 128,
+  "h": 128,
+  "kind": "item",
+  "name": "补给箱"
+ },
+ "item_gold": {
+  "path": "assets/items/item_gold.png",
+  "w": 128,
+  "h": 128,
+  "kind": "item",
+  "name": "金币"
+ },
+ "skill_wood": {
+  "path": "assets/skills/skill_wood.png",
+  "w": 128,
+  "h": 128,
+  "kind": "skill",
+  "name": "纤维采集"
+ },
+ "skill_ore": {
+  "path": "assets/skills/skill_ore.png",
+  "w": 128,
+  "h": 128,
+  "kind": "skill",
+  "name": "合金采矿"
+ },
+ "skill_herb": {
+  "path": "assets/skills/skill_herb.png",
+  "w": 128,
+  "h": 128,
+  "kind": "skill",
+  "name": "星草采集"
+ },
+ "skill_forge": {
+  "path": "assets/skills/skill_forge.png",
+  "w": 128,
+  "h": 128,
+  "kind": "skill",
+  "name": "装备锻造"
+ },
+ "skill_alch": {
+  "path": "assets/skills/skill_alch.png",
+  "w": 128,
+  "h": 128,
+  "kind": "skill",
+  "name": "纳米合成"
+ },
+ "talent_t_atk": {
+  "path": "assets/talents/talent_t_atk.png",
+  "w": 128,
+  "h": 128,
+  "kind": "talent",
+  "name": "火力（战）"
+ },
+ "talent_t_crit": {
+  "path": "assets/talents/talent_t_crit.png",
+  "w": 128,
+  "h": 128,
+  "kind": "talent",
+  "name": "锁定（战）"
+ },
+ "talent_t_as": {
+  "path": "assets/talents/talent_t_as.png",
+  "w": 128,
+  "h": 128,
+  "kind": "talent",
+  "name": "过载（战）"
+ },
+ "talent_t_ls": {
+  "path": "assets/talents/talent_t_ls.png",
+  "w": 128,
+  "h": 128,
+  "kind": "talent",
+  "name": "汲取（战）"
+ },
+ "talent_t_hp": {
+  "path": "assets/talents/talent_t_hp.png",
+  "w": 128,
+  "h": 128,
+  "kind": "talent",
+  "name": "装甲（守）"
+ },
+ "talent_t_def": {
+  "path": "assets/talents/talent_t_def.png",
+  "w": 128,
+  "h": 128,
+  "kind": "talent",
+  "name": "力场（守）"
+ },
+ "talent_t_regen": {
+  "path": "assets/talents/talent_t_regen.png",
+  "w": 128,
+  "h": 128,
+  "kind": "talent",
+  "name": "纳米修复（守）"
+ },
+ "talent_t_pot": {
+  "path": "assets/talents/talent_t_pot.png",
+  "w": 128,
+  "h": 128,
+  "kind": "talent",
+  "name": "纳米亲和（守）"
+ },
+ "talent_t_xp": {
+  "path": "assets/talents/talent_t_xp.png",
+  "w": 128,
+  "h": 128,
+  "kind": "talent",
+  "name": "数据解析（运）"
+ },
+ "talent_t_gold": {
+  "path": "assets/talents/talent_t_gold.png",
+  "w": 128,
+  "h": 128,
+  "kind": "talent",
+  "name": "战利品回收（运）"
+ },
+ "talent_t_drop": {
+  "path": "assets/talents/talent_t_drop.png",
+  "w": 128,
+  "h": 128,
+  "kind": "talent",
+  "name": "幸运算法（运）"
+ },
+ "talent_t_off": {
+  "path": "assets/talents/talent_t_off.png",
+  "w": 128,
+  "h": 128,
+  "kind": "talent",
+  "name": "跃迁续航（运）"
+ },
+ "map_z1": {
+  "path": "assets/maps/map_z1.png",
+  "w": 768,
+  "h": 384,
+  "kind": "map",
+  "name": "异星丛林 · 场景"
+ },
+ "map_z2": {
+  "path": "assets/maps/map_z2.png",
+  "w": 768,
+  "h": 384,
+  "kind": "map",
+  "name": "塌陷采矿坑 · 场景"
+ },
+ "map_z3": {
+  "path": "assets/maps/map_z3.png",
+  "w": 768,
+  "h": 384,
+  "kind": "map",
+  "name": "毒雾沼泽 · 场景"
+ },
+ "map_z4": {
+  "path": "assets/maps/map_z4.png",
+  "w": 768,
+  "h": 384,
+  "kind": "map",
+  "name": "黑曜哨塔 · 场景"
+ },
+ "map_z5": {
+  "path": "assets/maps/map_z5.png",
+  "w": 768,
+  "h": 384,
+  "kind": "map",
+  "name": "冰封研究站 · 场景"
+ },
+ "map_z6": {
+  "path": "assets/maps/map_z6.png",
+  "w": 768,
+  "h": 384,
+  "kind": "map",
+  "name": "巨兽骸骨荒原 · 场景"
+ },
+ "map_world": {
+  "path": "assets/maps/map_world.png",
+  "w": 768,
+  "h": 384,
+  "kind": "map",
+  "name": "世界地图"
+ },
+ "fx_fireball": {
+  "path": "assets/fx/fx_fireball.png",
+  "w": 1024,
+  "h": 256,
+  "frames": 4,
+  "kind": "fx",
+  "name": "fireball",
+  "gif": "assets/fx/fx_fireball.gif"
+ },
+ "fx_multishot": {
+  "path": "assets/fx/fx_multishot.png",
+  "w": 1024,
+  "h": 256,
+  "frames": 4,
+  "kind": "fx",
+  "name": "multishot",
+  "gif": "assets/fx/fx_multishot.gif"
+ },
+ "fx_hit": {
+  "path": "assets/fx/fx_hit.png",
+  "w": 1024,
+  "h": 256,
+  "frames": 4,
+  "kind": "fx",
+  "name": "hit",
+  "gif": "assets/fx/fx_hit.gif"
+ },
+ "fx_crit": {
+  "path": "assets/fx/fx_crit.png",
+  "w": 1024,
+  "h": 256,
+  "frames": 4,
+  "kind": "fx",
+  "name": "crit",
+  "gif": "assets/fx/fx_crit.gif"
+ },
+ "fx_levelup": {
+  "path": "assets/fx/fx_levelup.png",
+  "w": 1024,
+  "h": 256,
+  "frames": 4,
+  "kind": "fx",
+  "name": "levelup",
+  "gif": "assets/fx/fx_levelup.gif"
+ },
+ "fx_death": {
+  "path": "assets/fx/fx_death.png",
+  "w": 1024,
+  "h": 256,
+  "frames": 4,
+  "kind": "fx",
+  "name": "death",
+  "gif": "assets/fx/fx_death.gif"
+ },
+ "fx_loot": {
+  "path": "assets/fx/fx_loot.png",
+  "w": 1024,
+  "h": 256,
+  "frames": 4,
+  "kind": "fx",
+  "name": "loot",
+  "gif": "assets/fx/fx_loot.gif"
+ },
+ "atk_mage": {
+  "path": "assets/fx/atk_mage.png",
+  "w": 1024,
+  "h": 256,
+  "frames": 4,
+  "kind": "fx",
+  "name": "普攻·等离子术士",
+  "gif": "assets/fx/atk_mage.gif"
+ },
+ "atk_ranger": {
+  "path": "assets/fx/atk_ranger.png",
+  "w": 1024,
+  "h": 256,
+  "frames": 4,
+  "kind": "fx",
+  "name": "普攻·轨道游骑",
+  "gif": "assets/fx/atk_ranger.gif"
+ },
+ "ui_crest": {
+  "path": "assets/ui/ui_crest.png",
+  "w": 128,
+  "h": 128,
+  "kind": "ui",
+  "name": "crest"
+ },
+ "ui_tab_fight": {
+  "path": "assets/ui/ui_tab_fight.png",
+  "w": 128,
+  "h": 128,
+  "kind": "ui",
+  "name": "tab_fight"
+ },
+ "ui_tab_gather": {
+  "path": "assets/ui/ui_tab_gather.png",
+  "w": 128,
+  "h": 128,
+  "kind": "ui",
+  "name": "tab_gather"
+ },
+ "ui_tab_craft": {
+  "path": "assets/ui/ui_tab_craft.png",
+  "w": 128,
+  "h": 128,
+  "kind": "ui",
+  "name": "tab_craft"
+ },
+ "ui_tab_char": {
+  "path": "assets/ui/ui_tab_char.png",
+  "w": 128,
+  "h": 128,
+  "kind": "ui",
+  "name": "tab_char"
+ },
+ "ui_tab_talent": {
+  "path": "assets/ui/ui_tab_talent.png",
+  "w": 128,
+  "h": 128,
+  "kind": "ui",
+  "name": "tab_talent"
+ },
+ "ui_tab_codex": {
+  "path": "assets/ui/ui_tab_codex.png",
+  "w": 128,
+  "h": 128,
+  "kind": "ui",
+  "name": "tab_codex"
+ },
+ "ui_tab_oath": {
+  "path": "assets/ui/ui_tab_oath.png",
+  "w": 128,
+  "h": 128,
+  "kind": "ui",
+  "name": "tab_oath"
+ },
+ "ui_icon_gold": {
+  "path": "assets/ui/ui_icon_gold.png",
+  "w": 128,
+  "h": 128,
+  "kind": "ui",
+  "name": "icon_gold"
+ },
+ "ui_icon_hp": {
+  "path": "assets/ui/ui_icon_hp.png",
+  "w": 128,
+  "h": 128,
+  "kind": "ui",
+  "name": "icon_hp"
+ },
+ "ui_icon_xp": {
+  "path": "assets/ui/ui_icon_xp.png",
+  "w": 128,
+  "h": 128,
+  "kind": "ui",
+  "name": "icon_xp"
+ },
+ "stage_z1": {
+  "path": "assets/stages/stage_z1.png",
+  "w": 768,
+  "h": 384,
+  "kind": "stage",
+  "name": "异星丛林 · 战斗舞台"
+ },
+ "ui_tab_gear": {
+  "path": "assets/ui/ui_tab_gear.png",
+  "w": 128,
+  "h": 128,
+  "kind": "ui",
+  "name": "tab_gear"
+ },
+ "stage_z2": {
+  "path": "assets/stages/stage_z2.png",
+  "w": 768,
+  "h": 384,
+  "kind": "stage",
+  "name": "塌陷采矿坑 · 战斗舞台"
+ },
+ "stage_z3": {
+  "path": "assets/stages/stage_z3.png",
+  "w": 768,
+  "h": 384,
+  "kind": "stage",
+  "name": "毒雾沼泽 · 战斗舞台"
+ },
+ "stage_z4": {
+  "path": "assets/stages/stage_z4.png",
+  "w": 768,
+  "h": 384,
+  "kind": "stage",
+  "name": "黑曜哨塔 · 战斗舞台"
+ },
+ "stage_z5": {
+  "path": "assets/stages/stage_z5.png",
+  "w": 768,
+  "h": 384,
+  "kind": "stage",
+  "name": "冰封研究站 · 战斗舞台"
+ },
+ "stage_z6": {
+  "path": "assets/stages/stage_z6.png",
+  "w": 768,
+  "h": 384,
+  "kind": "stage",
+  "name": "巨兽骸骨荒原 · 战斗舞台"
+ },
+ "ui_tab_combine": {
+  "path": "assets/ui/ui_tab_combine.png",
+  "w": 128,
+  "h": 128,
+  "kind": "ui",
+  "name": "tab_combine"
+ },
+ "ui_tab_bag": {
+  "path": "assets/ui/ui_tab_bag.png",
+  "w": 128,
+  "h": 128,
+  "kind": "ui",
+  "name": "tab_bag"
+ },
+ "ui_slot_weapon": {
+  "path": "assets/ui/ui_slot_weapon.png",
+  "w": 128,
+  "h": 128,
+  "kind": "ui",
+  "name": "slot_weapon"
+ },
+ "ui_slot_armor": {
+  "path": "assets/ui/ui_slot_armor.png",
+  "w": 128,
+  "h": 128,
+  "kind": "ui",
+  "name": "slot_armor"
+ },
+ "ui_slot_trinket": {
+  "path": "assets/ui/ui_slot_trinket.png",
+  "w": 128,
+  "h": 128,
+  "kind": "ui",
+  "name": "slot_trinket"
+ },
+ "ui_mark": {
+  "path": "assets/ui/ui_mark.png",
+  "w": 128,
+  "h": 128,
+  "kind": "ui",
+  "name": "mark"
+ },
+ "eq_necklace_1_r0": {
+  "path": "assets/equipment/eq_necklace_1_r0.png",
+  "w": 128,
+  "h": 128,
+  "kind": "equipment",
+  "name": "兽牙能量项链（普通）"
+ },
+ "eq_necklace_1_r1": {
+  "path": "assets/equipment/eq_necklace_1_r1.png",
+  "w": 128,
+  "h": 128,
+  "kind": "equipment",
+  "name": "精铸兽牙能量项链（精良）"
+ },
+ "eq_necklace_1_r2": {
+  "path": "assets/equipment/eq_necklace_1_r2.png",
+  "w": 128,
+  "h": 128,
+  "kind": "equipment",
+  "name": "符文兽牙能量项链（稀有）"
+ },
+ "eq_necklace_1_r3": {
+  "path": "assets/equipment/eq_necklace_1_r3.png",
+  "w": 128,
+  "h": 128,
+  "kind": "equipment",
+  "name": "星骸兽牙能量项链（史诗）"
+ },
+ "eq_necklace_1_r4": {
+  "path": "assets/equipment/eq_necklace_1_r4.png",
+  "w": 128,
+  "h": 128,
+  "kind": "equipment",
+  "name": "不朽兽牙能量项链（传说）"
+ },
+ "eq_necklace_2_r0": {
+  "path": "assets/equipment/eq_necklace_2_r0.png",
+  "w": 128,
+  "h": 128,
+  "kind": "equipment",
+  "name": "数据颈环（普通）"
+ },
+ "eq_necklace_2_r1": {
+  "path": "assets/equipment/eq_necklace_2_r1.png",
+  "w": 128,
+  "h": 128,
+  "kind": "equipment",
+  "name": "精铸数据颈环（精良）"
+ },
+ "eq_necklace_2_r2": {
+  "path": "assets/equipment/eq_necklace_2_r2.png",
+  "w": 128,
+  "h": 128,
+  "kind": "equipment",
+  "name": "符文数据颈环（稀有）"
+ },
+ "eq_necklace_2_r3": {
+  "path": "assets/equipment/eq_necklace_2_r3.png",
+  "w": 128,
+  "h": 128,
+  "kind": "equipment",
+  "name": "星骸数据颈环（史诗）"
+ },
+ "eq_necklace_2_r4": {
+  "path": "assets/equipment/eq_necklace_2_r4.png",
+  "w": 128,
+  "h": 128,
+  "kind": "equipment",
+  "name": "不朽数据颈环（传说）"
+ },
+ "ui_slot_necklace": {
+  "path": "assets/ui/ui_slot_necklace.png",
+  "w": 128,
+  "h": 128,
+  "kind": "ui",
+  "name": "slot_necklace"
+ },
+ "ui_slot_cloak": {
+  "path": "assets/ui/ui_slot_cloak.png",
+  "w": 128,
+  "h": 128,
+  "kind": "ui",
+  "name": "slot_cloak"
+ },
+ "ui_slot_gloves": {
+  "path": "assets/ui/ui_slot_gloves.png",
+  "w": 128,
+  "h": 128,
+  "kind": "ui",
+  "name": "slot_gloves"
+ },
+ "ui_slot_belt": {
+  "path": "assets/ui/ui_slot_belt.png",
+  "w": 128,
+  "h": 128,
+  "kind": "ui",
+  "name": "slot_belt"
+ },
+ "ui_slot_boots": {
+  "path": "assets/ui/ui_slot_boots.png",
+  "w": 128,
+  "h": 128,
+  "kind": "ui",
+  "name": "slot_boots"
+ },
+ "eq_cloak_1_r0": {
+  "path": "assets/equipment/eq_cloak_1_r0.png",
+  "w": 128,
+  "h": 128,
+  "kind": "equipment",
+  "name": "旅者光学斗篷（普通）"
+ },
+ "eq_cloak_1_r1": {
+  "path": "assets/equipment/eq_cloak_1_r1.png",
+  "w": 128,
+  "h": 128,
+  "kind": "equipment",
+  "name": "精铸旅者光学斗篷（精良）"
+ },
+ "eq_cloak_1_r2": {
+  "path": "assets/equipment/eq_cloak_1_r2.png",
+  "w": 128,
+  "h": 128,
+  "kind": "equipment",
+  "name": "符文旅者光学斗篷（稀有）"
+ },
+ "eq_cloak_1_r3": {
+  "path": "assets/equipment/eq_cloak_1_r3.png",
+  "w": 128,
+  "h": 128,
+  "kind": "equipment",
+  "name": "星骸旅者光学斗篷（史诗）"
+ },
+ "eq_cloak_1_r4": {
+  "path": "assets/equipment/eq_cloak_1_r4.png",
+  "w": 128,
+  "h": 128,
+  "kind": "equipment",
+  "name": "不朽旅者光学斗篷（传说）"
+ },
+ "eq_cloak_2_r0": {
+  "path": "assets/equipment/eq_cloak_2_r0.png",
+  "w": 128,
+  "h": 128,
+  "kind": "equipment",
+  "name": "战纹能量披风（普通）"
+ },
+ "eq_cloak_2_r1": {
+  "path": "assets/equipment/eq_cloak_2_r1.png",
+  "w": 128,
+  "h": 128,
+  "kind": "equipment",
+  "name": "精铸战纹能量披风（精良）"
+ },
+ "eq_cloak_2_r2": {
+  "path": "assets/equipment/eq_cloak_2_r2.png",
+  "w": 128,
+  "h": 128,
+  "kind": "equipment",
+  "name": "符文战纹能量披风（稀有）"
+ },
+ "eq_cloak_2_r3": {
+  "path": "assets/equipment/eq_cloak_2_r3.png",
+  "w": 128,
+  "h": 128,
+  "kind": "equipment",
+  "name": "星骸战纹能量披风（史诗）"
+ },
+ "eq_cloak_2_r4": {
+  "path": "assets/equipment/eq_cloak_2_r4.png",
+  "w": 128,
+  "h": 128,
+  "kind": "equipment",
+  "name": "不朽战纹能量披风（传说）"
+ },
+ "eq_gloves_1_r0": {
+  "path": "assets/equipment/eq_gloves_1_r0.png",
+  "w": 128,
+  "h": 128,
+  "kind": "equipment",
+  "name": "战术护手（普通）"
+ },
+ "eq_gloves_1_r1": {
+  "path": "assets/equipment/eq_gloves_1_r1.png",
+  "w": 128,
+  "h": 128,
+  "kind": "equipment",
+  "name": "精铸战术护手（精良）"
+ },
+ "eq_gloves_1_r2": {
+  "path": "assets/equipment/eq_gloves_1_r2.png",
+  "w": 128,
+  "h": 128,
+  "kind": "equipment",
+  "name": "符文战术护手（稀有）"
+ },
+ "eq_gloves_1_r3": {
+  "path": "assets/equipment/eq_gloves_1_r3.png",
+  "w": 128,
+  "h": 128,
+  "kind": "equipment",
+  "name": "星骸战术护手（史诗）"
+ },
+ "eq_gloves_1_r4": {
+  "path": "assets/equipment/eq_gloves_1_r4.png",
+  "w": 128,
+  "h": 128,
+  "kind": "equipment",
+  "name": "不朽战术护手（传说）"
+ },
+ "eq_gloves_2_r0": {
+  "path": "assets/equipment/eq_gloves_2_r0.png",
+  "w": 128,
+  "h": 128,
+  "kind": "equipment",
+  "name": "动力护手（普通）"
+ },
+ "eq_gloves_2_r1": {
+  "path": "assets/equipment/eq_gloves_2_r1.png",
+  "w": 128,
+  "h": 128,
+  "kind": "equipment",
+  "name": "精铸动力护手（精良）"
+ },
+ "eq_gloves_2_r2": {
+  "path": "assets/equipment/eq_gloves_2_r2.png",
+  "w": 128,
+  "h": 128,
+  "kind": "equipment",
+  "name": "符文动力护手（稀有）"
+ },
+ "eq_gloves_2_r3": {
+  "path": "assets/equipment/eq_gloves_2_r3.png",
+  "w": 128,
+  "h": 128,
+  "kind": "equipment",
+  "name": "星骸动力护手（史诗）"
+ },
+ "eq_gloves_2_r4": {
+  "path": "assets/equipment/eq_gloves_2_r4.png",
+  "w": 128,
+  "h": 128,
+  "kind": "equipment",
+  "name": "不朽动力护手（传说）"
+ },
+ "eq_belt_1_r0": {
+  "path": "assets/equipment/eq_belt_1_r0.png",
+  "w": 128,
+  "h": 128,
+  "kind": "equipment",
+  "name": "战术腰带（普通）"
+ },
+ "eq_belt_1_r1": {
+  "path": "assets/equipment/eq_belt_1_r1.png",
+  "w": 128,
+  "h": 128,
+  "kind": "equipment",
+  "name": "精铸战术腰带（精良）"
+ },
+ "eq_belt_1_r2": {
+  "path": "assets/equipment/eq_belt_1_r2.png",
+  "w": 128,
+  "h": 128,
+  "kind": "equipment",
+  "name": "符文战术腰带（稀有）"
+ },
+ "eq_belt_1_r3": {
+  "path": "assets/equipment/eq_belt_1_r3.png",
+  "w": 128,
+  "h": 128,
+  "kind": "equipment",
+  "name": "星骸战术腰带（史诗）"
+ },
+ "eq_belt_1_r4": {
+  "path": "assets/equipment/eq_belt_1_r4.png",
+  "w": 128,
+  "h": 128,
+  "kind": "equipment",
+  "name": "不朽战术腰带（传说）"
+ },
+ "eq_belt_2_r0": {
+  "path": "assets/equipment/eq_belt_2_r0.png",
+  "w": 128,
+  "h": 128,
+  "kind": "equipment",
+  "name": "动力束带（普通）"
+ },
+ "eq_belt_2_r1": {
+  "path": "assets/equipment/eq_belt_2_r1.png",
+  "w": 128,
+  "h": 128,
+  "kind": "equipment",
+  "name": "精铸动力束带（精良）"
+ },
+ "eq_belt_2_r2": {
+  "path": "assets/equipment/eq_belt_2_r2.png",
+  "w": 128,
+  "h": 128,
+  "kind": "equipment",
+  "name": "符文动力束带（稀有）"
+ },
+ "eq_belt_2_r3": {
+  "path": "assets/equipment/eq_belt_2_r3.png",
+  "w": 128,
+  "h": 128,
+  "kind": "equipment",
+  "name": "星骸动力束带（史诗）"
+ },
+ "eq_belt_2_r4": {
+  "path": "assets/equipment/eq_belt_2_r4.png",
+  "w": 128,
+  "h": 128,
+  "kind": "equipment",
+  "name": "不朽动力束带（传说）"
+ },
+ "eq_boots_1_r0": {
+  "path": "assets/equipment/eq_boots_1_r0.png",
+  "w": 128,
+  "h": 128,
+  "kind": "equipment",
+  "name": "旅者推进靴（普通）"
+ },
+ "eq_boots_1_r1": {
+  "path": "assets/equipment/eq_boots_1_r1.png",
+  "w": 128,
+  "h": 128,
+  "kind": "equipment",
+  "name": "精铸旅者推进靴（精良）"
+ },
+ "eq_boots_1_r2": {
+  "path": "assets/equipment/eq_boots_1_r2.png",
+  "w": 128,
+  "h": 128,
+  "kind": "equipment",
+  "name": "符文旅者推进靴（稀有）"
+ },
+ "eq_boots_1_r3": {
+  "path": "assets/equipment/eq_boots_1_r3.png",
+  "w": 128,
+  "h": 128,
+  "kind": "equipment",
+  "name": "星骸旅者推进靴（史诗）"
+ },
+ "eq_boots_1_r4": {
+  "path": "assets/equipment/eq_boots_1_r4.png",
+  "w": 128,
+  "h": 128,
+  "kind": "equipment",
+  "name": "不朽旅者推进靴（传说）"
+ },
+ "eq_boots_2_r0": {
+  "path": "assets/equipment/eq_boots_2_r0.png",
+  "w": 128,
+  "h": 128,
+  "kind": "equipment",
+  "name": "动力战靴（普通）"
+ },
+ "eq_boots_2_r1": {
+  "path": "assets/equipment/eq_boots_2_r1.png",
+  "w": 128,
+  "h": 128,
+  "kind": "equipment",
+  "name": "精铸动力战靴（精良）"
+ },
+ "eq_boots_2_r2": {
+  "path": "assets/equipment/eq_boots_2_r2.png",
+  "w": 128,
+  "h": 128,
+  "kind": "equipment",
+  "name": "符文动力战靴（稀有）"
+ },
+ "eq_boots_2_r3": {
+  "path": "assets/equipment/eq_boots_2_r3.png",
+  "w": 128,
+  "h": 128,
+  "kind": "equipment",
+  "name": "星骸动力战靴（史诗）"
+ },
+ "eq_boots_2_r4": {
+  "path": "assets/equipment/eq_boots_2_r4.png",
+  "w": 128,
+  "h": 128,
+  "kind": "equipment",
+  "name": "不朽动力战靴（传说）"
+ },
+ "mon_z7_1": {
+  "path": "assets/monsters/mon_z7_1.png",
+  "w": 320,
+  "h": 320,
+  "kind": "monster",
+  "name": "云翼飞行异星人"
+ },
+ "mon_z7_2": {
+  "path": "assets/monsters/mon_z7_2.png",
+  "w": 320,
+  "h": 320,
+  "kind": "monster",
+  "name": "风能量元素"
+ },
+ "mon_z7_3": {
+  "path": "assets/monsters/mon_z7_3.png",
+  "w": 320,
+  "h": 320,
+  "kind": "monster",
+  "name": "天空哨兵机甲"
+ },
+ "mon_z7_4": {
+  "path": "assets/monsters/mon_z7_4.png",
+  "w": 320,
+  "h": 320,
+  "kind": "monster",
+  "name": "浮空水母异星体"
+ },
+ "boss_z7": {
+  "path": "assets/bosses/boss_z7.png",
+  "w": 448,
+  "h": 448,
+  "kind": "boss",
+  "name": "天梯守门人 · 塞拉夫机甲"
+ },
+ "mon_z8_1": {
+  "path": "assets/monsters/mon_z8_1.png",
+  "w": 320,
+  "h": 320,
+  "kind": "monster",
+  "name": "神殿石像鬼机甲"
+ },
+ "mon_z8_2": {
+  "path": "assets/monsters/mon_z8_2.png",
+  "w": 320,
+  "h": 320,
+  "kind": "monster",
+  "name": "圣殿机甲骑士"
+ },
+ "mon_z8_3": {
+  "path": "assets/monsters/mon_z8_3.png",
+  "w": 320,
+  "h": 320,
+  "kind": "monster",
+  "name": "光辉等离子元素"
+ },
+ "mon_z8_4": {
+  "path": "assets/monsters/mon_z8_4.png",
+  "w": 320,
+  "h": 320,
+  "kind": "monster",
+  "name": "翼狮异星巨兽"
+ },
+ "boss_z8": {
+  "path": "assets/bosses/boss_z8.png",
+  "w": 448,
+  "h": 448,
+  "kind": "boss",
+  "name": "大祭司 · 奥瑞尔"
+ },
+ "mon_z9_1": {
+  "path": "assets/monsters/mon_z9_1.png",
+  "w": 320,
+  "h": 320,
+  "kind": "monster",
+  "name": "星界幽魂全息体"
+ },
+ "mon_z9_2": {
+  "path": "assets/monsters/mon_z9_2.png",
+  "w": 320,
+  "h": 320,
+  "kind": "monster",
+  "name": "龙裔异星战士"
+ },
+ "mon_z9_3": {
+  "path": "assets/monsters/mon_z9_3.png",
+  "w": 320,
+  "h": 320,
+  "kind": "monster",
+  "name": "虚空裂隙兽"
+ },
+ "mon_z9_4": {
+  "path": "assets/monsters/mon_z9_4.png",
+  "w": 320,
+  "h": 320,
+  "kind": "monster",
+  "name": "王座重装机甲守卫"
+ },
+ "boss_z9": {
+  "path": "assets/bosses/boss_z9.png",
+  "w": 448,
+  "h": 448,
+  "kind": "boss",
+  "name": "天穹之主 · 阿斯特拉"
+ },
+ "map_z7": {
+  "path": "assets/maps/map_z7.png",
+  "w": 768,
+  "h": 384,
+  "kind": "map",
+  "name": "轨道天梯 · 场景"
+ },
+ "map_z8": {
+  "path": "assets/maps/map_z8.png",
+  "w": 768,
+  "h": 384,
+  "kind": "map",
+  "name": "浮空轨道神殿 · 场景"
+ },
+ "map_z9": {
+  "path": "assets/maps/map_z9.png",
+  "w": 768,
+  "h": 384,
+  "kind": "map",
+  "name": "天穹母舰 · 场景"
+ },
+ "stage_z7": {
+  "path": "assets/stages/stage_z7.png",
+  "w": 768,
+  "h": 384,
+  "kind": "stage",
+  "name": "轨道天梯 · 战斗舞台"
+ },
+ "stage_z8": {
+  "path": "assets/stages/stage_z8.png",
+  "w": 768,
+  "h": 384,
+  "kind": "stage",
+  "name": "浮空轨道神殿 · 战斗舞台"
+ },
+ "stage_z9": {
+  "path": "assets/stages/stage_z9.png",
+  "w": 768,
+  "h": 384,
+  "kind": "stage",
+  "name": "天穹母舰 · 战斗舞台"
+ },
+ "mon_z10_1": {
+  "path": "assets/monsters/mon_z10_1.png",
+  "w": 320,
+  "h": 320,
+  "kind": "monster",
+  "name": "荆棘甲狼兽"
+ },
+ "mon_z10_2": {
+  "path": "assets/monsters/mon_z10_2.png",
+  "w": 320,
+  "h": 320,
+  "kind": "monster",
+  "name": "荒原掠夺者"
+ },
+ "mon_z10_3": {
+  "path": "assets/monsters/mon_z10_3.png",
+  "w": 320,
+  "h": 320,
+  "kind": "monster",
+  "name": "刺藤异星植物怪"
+ },
+ "mon_z10_4": {
+  "path": "assets/monsters/mon_z10_4.png",
+  "w": 320,
+  "h": 320,
+  "kind": "monster",
+  "name": "赤鬃装甲野猪"
+ },
+ "boss_z10": {
+  "path": "assets/bosses/boss_z10.png",
+  "w": 448,
+  "h": 448,
+  "kind": "boss",
+  "name": "荒原之主 · 索恩机甲"
+ },
+ "mon_z11_1": {
+  "path": "assets/monsters/mon_z11_1.png",
+  "w": 320,
+  "h": 320,
+  "kind": "monster",
+  "name": "锈蚀机械卫兵"
+ },
+ "mon_z11_2": {
+  "path": "assets/monsters/mon_z11_2.png",
+  "w": 320,
+  "h": 320,
+  "kind": "monster",
+  "name": "要塞轨道弩手"
+ },
+ "mon_z11_3": {
+  "path": "assets/monsters/mon_z11_3.png",
+  "w": 320,
+  "h": 320,
+  "kind": "monster",
+  "name": "熔炉能量元素"
+ },
+ "mon_z11_4": {
+  "path": "assets/monsters/mon_z11_4.png",
+  "w": 320,
+  "h": 320,
+  "kind": "monster",
+  "name": "铁链重型傀儡"
+ },
+ "boss_z11": {
+  "path": "assets/bosses/boss_z11.png",
+  "w": 448,
+  "h": 448,
+  "kind": "boss",
+  "name": "要塞将军 · 格瑞姆机甲"
+ },
+ "mon_z12_1": {
+  "path": "assets/monsters/mon_z12_1.png",
+  "w": 320,
+  "h": 320,
+  "kind": "monster",
+  "name": "巨树生物机甲守卫"
+ },
+ "mon_z12_2": {
+  "path": "assets/monsters/mon_z12_2.png",
+  "w": 320,
+  "h": 320,
+  "kind": "monster",
+  "name": "苔藓巨魔异星体"
+ },
+ "mon_z12_3": {
+  "path": "assets/monsters/mon_z12_3.png",
+  "w": 320,
+  "h": 320,
+  "kind": "monster",
+  "name": "树精能量体"
+ },
+ "mon_z12_4": {
+  "path": "assets/monsters/mon_z12_4.png",
+  "w": 320,
+  "h": 320,
+  "kind": "monster",
+  "name": "腐化木质感染体"
+ },
+ "boss_z12": {
+  "path": "assets/bosses/boss_z12.png",
+  "w": 448,
+  "h": 448,
+  "kind": "boss",
+  "name": "巨树之灵 · 德鲁因"
+ },
+ "mon_z13_1": {
+  "path": "assets/monsters/mon_z13_1.png",
+  "w": 320,
+  "h": 320,
+  "kind": "monster",
+  "name": "礁石装甲蟹"
+ },
+ "mon_z13_2": {
+  "path": "assets/monsters/mon_z13_2.png",
+  "w": 320,
+  "h": 320,
+  "kind": "monster",
+  "name": "毒刺水母异星体"
+ },
+ "mon_z13_3": {
+  "path": "assets/monsters/mon_z13_3.png",
+  "w": 320,
+  "h": 320,
+  "kind": "monster",
+  "name": "沉船残骸机械骷髅"
+ },
+ "mon_z13_4": {
+  "path": "assets/monsters/mon_z13_4.png",
+  "w": 320,
+  "h": 320,
+  "kind": "monster",
+  "name": "海妖异星体"
+ },
+ "boss_z13": {
+  "path": "assets/bosses/boss_z13.png",
+  "w": 448,
+  "h": 448,
+  "kind": "boss",
+  "name": "珊瑚女王 · 科拉尔"
+ },
+ "mon_z14_1": {
+  "path": "assets/monsters/mon_z14_1.png",
+  "w": 320,
+  "h": 320,
+  "kind": "monster",
+  "name": "深渊触手巨兽"
+ },
+ "mon_z14_2": {
+  "path": "assets/monsters/mon_z14_2.png",
+  "w": 320,
+  "h": 320,
+  "kind": "monster",
+  "name": "海墓重装守卫"
+ },
+ "mon_z14_3": {
+  "path": "assets/monsters/mon_z14_3.png",
+  "w": 320,
+  "h": 320,
+  "kind": "monster",
+  "name": "磷光水母"
+ },
+ "mon_z14_4": {
+  "path": "assets/monsters/mon_z14_4.png",
+  "w": 320,
+  "h": 320,
+  "kind": "monster",
+  "name": "溺水幽魂全息体"
+ },
+ "boss_z14": {
+  "path": "assets/bosses/boss_z14.png",
+  "w": 448,
+  "h": 448,
+  "kind": "boss",
+  "name": "深海君王 · 纳莫尔"
+ },
+ "mon_z15_1": {
+  "path": "assets/monsters/mon_z15_1.png",
+  "w": 320,
+  "h": 320,
+  "kind": "monster",
+  "name": "风暴等离子元素"
+ },
+ "mon_z15_2": {
+  "path": "assets/monsters/mon_z15_2.png",
+  "w": 320,
+  "h": 320,
+  "kind": "monster",
+  "name": "雷鸣机械海鸟"
+ },
+ "mon_z15_3": {
+  "path": "assets/monsters/mon_z15_3.png",
+  "w": 320,
+  "h": 320,
+  "kind": "monster",
+  "name": "漩涡能量怪"
+ },
+ "mon_z15_4": {
+  "path": "assets/monsters/mon_z15_4.png",
+  "w": 320,
+  "h": 320,
+  "kind": "monster",
+  "name": "雷暴重型机甲"
+ },
+ "boss_z15": {
+  "path": "assets/bosses/boss_z15.png",
+  "w": 448,
+  "h": 448,
+  "kind": "boss",
+  "name": "风暴之眼 · 忒提斯"
+ },
+ "mon_z16_1": {
+  "path": "assets/monsters/mon_z16_1.png",
+  "w": 320,
+  "h": 320,
+  "kind": "monster",
+  "name": "星辉能量精灵"
+ },
+ "mon_z16_2": {
+  "path": "assets/monsters/mon_z16_2.png",
+  "w": 320,
+  "h": 320,
+  "kind": "monster",
+  "name": "星尘机甲傀儡"
+ },
+ "mon_z16_3": {
+  "path": "assets/monsters/mon_z16_3.png",
+  "w": 320,
+  "h": 320,
+  "kind": "monster",
+  "name": "彗尾异星狐"
+ },
+ "mon_z16_4": {
+  "path": "assets/monsters/mon_z16_4.png",
+  "w": 320,
+  "h": 320,
+  "kind": "monster",
+  "name": "虚空蝶"
+ },
+ "boss_z16": {
+  "path": "assets/bosses/boss_z16.png",
+  "w": 448,
+  "h": 448,
+  "kind": "boss",
+  "name": "星辉使者 · 露娜"
+ },
+ "mon_z17_1": {
+  "path": "assets/monsters/mon_z17_1.png",
+  "w": 320,
+  "h": 320,
+  "kind": "monster",
+  "name": "圣殿机甲指挥官"
+ },
+ "mon_z17_2": {
+  "path": "assets/monsters/mon_z17_2.png",
+  "w": 320,
+  "h": 320,
+  "kind": "monster",
+  "name": "光辉巨像机甲"
+ },
+ "mon_z17_3": {
+  "path": "assets/monsters/mon_z17_3.png",
+  "w": 320,
+  "h": 320,
+  "kind": "monster",
+  "name": "圣光等离子元素"
+ },
+ "mon_z17_4": {
+  "path": "assets/monsters/mon_z17_4.png",
+  "w": 320,
+  "h": 320,
+  "kind": "monster",
+  "name": "审判天使机甲"
+ },
+ "boss_z17": {
+  "path": "assets/bosses/boss_z17.png",
+  "w": 448,
+  "h": 448,
+  "kind": "boss",
+  "name": "圣殿审判官 · 米迦勒机甲"
+ },
+ "mon_z18_1": {
+  "path": "assets/monsters/mon_z18_1.png",
+  "w": 320,
+  "h": 320,
+  "kind": "monster",
+  "name": "星辰机械巨龙"
+ },
+ "mon_z18_2": {
+  "path": "assets/monsters/mon_z18_2.png",
+  "w": 320,
+  "h": 320,
+  "kind": "monster",
+  "name": "时之守卫机甲"
+ },
+ "mon_z18_3": {
+  "path": "assets/monsters/mon_z18_3.png",
+  "w": 320,
+  "h": 320,
+  "kind": "monster",
+  "name": "虚空君王异星领主"
+ },
+ "mon_z18_4": {
+  "path": "assets/monsters/mon_z18_4.png",
+  "w": 320,
+  "h": 320,
+  "kind": "monster",
+  "name": "万象化身终极体"
+ },
+ "boss_z18": {
+  "path": "assets/bosses/boss_z18.png",
+  "w": 448,
+  "h": 448,
+  "kind": "boss",
+  "name": "万象之主 · 阿卡夏"
+ },
+ "talent_t_break": {
+  "path": "assets/talents/talent_t_break.png",
+  "w": 128,
+  "h": 128,
+  "kind": "talent",
+  "name": "穿甲（战）"
+ },
+ "talent_t_smash": {
+  "path": "assets/talents/talent_t_smash.png",
+  "w": 128,
+  "h": 128,
+  "kind": "talent",
+  "name": "重击（战）"
+ },
+ "talent_t_will": {
+  "path": "assets/talents/talent_t_will.png",
+  "w": 128,
+  "h": 128,
+  "kind": "talent",
+  "name": "狂战（战）"
+ },
+ "talent_t_tough": {
+  "path": "assets/talents/talent_t_tough.png",
+  "w": 128,
+  "h": 128,
+  "kind": "talent",
+  "name": "强化骨架（守）"
+ },
+ "talent_t_thorn": {
+  "path": "assets/talents/talent_t_thorn.png",
+  "w": 128,
+  "h": 128,
+  "kind": "talent",
+  "name": "反射甲（守）"
+ },
+ "talent_t_undying": {
+  "path": "assets/talents/talent_t_undying.png",
+  "w": 128,
+  "h": 128,
+  "kind": "talent",
+  "name": "不屈核心（守）"
+ },
+ "talent_t_insight": {
+  "path": "assets/talents/talent_t_insight.png",
+  "w": 128,
+  "h": 128,
+  "kind": "talent",
+  "name": "弱点分析（运）"
+ },
+ "talent_t_fortune": {
+  "path": "assets/talents/talent_t_fortune.png",
+  "w": 128,
+  "h": 128,
+  "kind": "talent",
+  "name": "概率增幅（运）"
+ },
+ "talent_t_fate": {
+  "path": "assets/talents/talent_t_fate.png",
+  "w": 128,
+  "h": 128,
+  "kind": "talent",
+  "name": "集群猎杀（运）"
+ },
+ "map_z10": {
+  "path": "assets/maps/map_z10.png",
+  "w": 768,
+  "h": 384,
+  "kind": "map",
+  "name": "黑棘荒原 · 场景"
+ },
+ "map_z11": {
+  "path": "assets/maps/map_z11.png",
+  "w": 768,
+  "h": 384,
+  "kind": "map",
+  "name": "锈铁要塞 · 场景"
+ },
+ "map_z12": {
+  "path": "assets/maps/map_z12.png",
+  "w": 768,
+  "h": 384,
+  "kind": "map",
+  "name": "巨树遗迹 · 场景"
+ },
+ "map_z13": {
+  "path": "assets/maps/map_z13.png",
+  "w": 768,
+  "h": 384,
+  "kind": "map",
+  "name": "珊瑚暗礁 · 场景"
+ },
+ "map_z14": {
+  "path": "assets/maps/map_z14.png",
+  "w": 768,
+  "h": 384,
+  "kind": "map",
+  "name": "深海渊庭 · 场景"
+ },
+ "map_z15": {
+  "path": "assets/maps/map_z15.png",
+  "w": 768,
+  "h": 384,
+  "kind": "map",
+  "name": "风暴海眼 · 场景"
+ },
+ "map_z16": {
+  "path": "assets/maps/map_z16.png",
+  "w": 768,
+  "h": 384,
+  "kind": "map",
+  "name": "星辉回廊 · 场景"
+ },
+ "map_z17": {
+  "path": "assets/maps/map_z17.png",
+  "w": 768,
+  "h": 384,
+  "kind": "map",
+  "name": "永恒圣殿 · 场景"
+ },
+ "map_z18": {
+  "path": "assets/maps/map_z18.png",
+  "w": 768,
+  "h": 384,
+  "kind": "map",
+  "name": "万象王庭 · 场景"
+ },
+ "stage_z10": {
+  "path": "assets/stages/stage_z10.png",
+  "w": 768,
+  "h": 384,
+  "kind": "stage",
+  "name": "黑棘荒原 · 战斗舞台"
+ },
+ "stage_z11": {
+  "path": "assets/stages/stage_z11.png",
+  "w": 768,
+  "h": 384,
+  "kind": "stage",
+  "name": "锈铁要塞 · 战斗舞台"
+ },
+ "stage_z12": {
+  "path": "assets/stages/stage_z12.png",
+  "w": 768,
+  "h": 384,
+  "kind": "stage",
+  "name": "巨树遗迹 · 战斗舞台"
+ },
+ "stage_z13": {
+  "path": "assets/stages/stage_z13.png",
+  "w": 768,
+  "h": 384,
+  "kind": "stage",
+  "name": "珊瑚暗礁 · 战斗舞台"
+ },
+ "stage_z14": {
+  "path": "assets/stages/stage_z14.png",
+  "w": 768,
+  "h": 384,
+  "kind": "stage",
+  "name": "深海渊庭 · 战斗舞台"
+ },
+ "stage_z15": {
+  "path": "assets/stages/stage_z15.png",
+  "w": 768,
+  "h": 384,
+  "kind": "stage",
+  "name": "风暴海眼 · 战斗舞台"
+ },
+ "stage_z16": {
+  "path": "assets/stages/stage_z16.png",
+  "w": 768,
+  "h": 384,
+  "kind": "stage",
+  "name": "星辉回廊 · 战斗舞台"
+ },
+ "stage_z17": {
+  "path": "assets/stages/stage_z17.png",
+  "w": 768,
+  "h": 384,
+  "kind": "stage",
+  "name": "永恒圣殿 · 战斗舞台"
+ },
+ "stage_z18": {
+  "path": "assets/stages/stage_z18.png",
+  "w": 768,
+  "h": 384,
+  "kind": "stage",
+  "name": "万象王庭 · 战斗舞台"
+ },
+ "talent_t_sweep": {
+  "path": "assets/talents/talent_t_sweep.png",
+  "w": 128,
+  "h": 128,
+  "kind": "talent",
+  "name": "横扫齐射（守）"
+ },
+ "fx_aoe_cleave": {
+  "path": "assets/fx/fx_aoe_cleave.png",
+  "w": 1024,
+  "h": 256,
+  "frames": 4,
+  "kind": "fx",
+  "name": "aoe_cleave",
+  "gif": "assets/fx/fx_aoe_cleave.gif"
+ },
+ "fx_aoe_meteor": {
+  "path": "assets/fx/fx_aoe_meteor.png",
+  "w": 1024,
+  "h": 256,
+  "frames": 4,
+  "kind": "fx",
+  "name": "aoe_meteor",
+  "gif": "assets/fx/fx_aoe_meteor.gif"
+ },
+ "fx_aoe_rain": {
+  "path": "assets/fx/fx_aoe_rain.png",
+  "w": 1024,
+  "h": 256,
+  "frames": 4,
+  "kind": "fx",
+  "name": "aoe_rain",
+  "gif": "assets/fx/fx_aoe_rain.gif"
+ }
+}
